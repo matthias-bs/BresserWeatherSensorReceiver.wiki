@@ -4,6 +4,8 @@
 
 e.g. Weather Sensor and Soil Moisture Sensor
 
+Option for skipping unwanted sensors (e.g. neighbours')
+
 3 Different solutions are considered:
 
 ### Solution 1
@@ -11,12 +13,41 @@ e.g. Weather Sensor and Soil Moisture Sensor
 * save decoded data into temporary buffer
 * copy data into final structure
 
-Pros:
+**Pros:**
 
-    * easy to implement
-    * clean code structure
+* easy to implement
+* clean code structure
 
-Cons:
+**Cons:**
 
-    * memory wasted for temporary buffer
-    * time for copying data
+* memory wasted for temporary buffer
+* time for copying data
+
+### Solution 2
+* handle radio messages in predefined order
+* save decoded data into final structure
+
+**Pros:**
+
+* easy to implement
+* clean code structure
+* efficient memory utilization
+
+**Cons:**
+
+* inefficient usage of CPU time waiting for desired message
+
+### Solution 3
+* decode radio messages in order as received
+* save decoded data into final buffer in reception order; check for messages already received (either complete or incomplete)
+* map data buffer (order of reception) to predefined order for presentation
+
+**Pros:**
+
+* efficient memory utilization
+* efficient usage of CPU time
+
+**Cons:**
+
+* somewhat difficult to implement
+* potentially fuzzy code structure
