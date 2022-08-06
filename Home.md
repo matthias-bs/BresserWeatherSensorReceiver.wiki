@@ -39,7 +39,7 @@ Option for skipping unwanted sensors (e.g. neighbours')
 
 ### Solution 3
 * decode radio messages in order as received
-* save decoded data into final buffer in reception order; check for messages already received (either complete or incomplete)
+* save decoded data into final buffer in reception order; check for data already received (either complete or incomplete)
 * map data buffer (order of reception) to predefined order for presentation
 
 **Pros:**
