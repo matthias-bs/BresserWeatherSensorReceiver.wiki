@@ -52,7 +52,9 @@ Option for skipping unwanted sensors (e.g. neighbours') - currently messages are
 * somewhat difficult to implement
 * potentially fuzzy code structure
 
-### Update: Solution #3 has been implemented and the code does not look too bad, IMHO!
+### Implemented: Solution #3
+
+Solution #3 has been implemented and the code does not look too bad, IMHO!
 
 ## Implementing Rain Gauge Statistics
 
