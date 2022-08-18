@@ -70,3 +70,7 @@ The following problems have to be addressed:
 * Do we have to consider daylight saving time?
 
 [1]: To get an idea of which range amount of rain can be expected in specific time, I had a look at [Wikipedia's list of weather records](https://en.wikipedia.org/wiki/List_of_weather_records#Rain).
+
+## Lightning sensor
+
+In need of a lightning sensor? Stay tuned: https://github.com/merbanan/rtl_433/issues/2140
