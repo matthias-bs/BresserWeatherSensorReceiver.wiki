@@ -56,6 +56,15 @@ Option for skipping unwanted sensors (e.g. neighbours') - currently messages are
 
 ## Implementing Rain Gauge Statistics
 
-Currently, the rain gauge value is provided as-is, 0...9999 mm for the "5-in-1" protocol, 0...19999 for the "6-in-1" protocol. When an overflow occurred in the former, my main customer (Dad!) thought he had found a bug! (Whaaat?)
+Currently, the rain gauge value is provided as-is, 0...9999 mm for the "5-in-1" protocol, 0...19999 for the "6-in-1" protocol. When an overflow occurred in the former, my main and only customer (Dad!) thought that he had found a bug in my code! (Whaaat? :open_mouth:) After some explanation, he stated that it would be nice to have the same kind of data on the smartphone's MQTT Panel as on the Bresser weather station display. Here comes the feature request...
 
-To get an idea of which range of values can be expected in specific time, I had a look at [Wikipedia's list of weather records](https://en.wikipedia.org/wiki/List_of_weather_records#Rain).
+The following problems have to be addressed: 
+* Which values are needed?
+* Which range can be expected from those values?<sup>1</sup>
+* Which data has to be accumulated in nonvolatile memory
+* How does this data fit into the limited LoRaWAN payload?
+* How to get the date and time of day (from the LoRaWAN network)?
+* Which re-syncing interval of the RTC to the network time is reasonable?
+* Do we have to consider daylight saving time?
+
+[1]: To get an idea of which range amount of rain can be expected in specific time, I had a look at [Wikipedia's list of weather records](https://en.wikipedia.org/wiki/List_of_weather_records#Rain).
