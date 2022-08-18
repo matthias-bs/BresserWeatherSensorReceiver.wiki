@@ -40,7 +40,7 @@ Option for skipping unwanted sensors (e.g. neighbours') - currently messages are
 ### Solution 3
 * decode radio messages in order as received
 * save decoded data into final buffer in reception order; check for data already received (either complete or incomplete)
-* map data buffer (order of reception) to predefined order for presentation
+* map data buffer (order of reception) to predefined order or search for desired sensor ID/type for presentation
 
 **Pros:**
 
@@ -51,3 +51,11 @@ Option for skipping unwanted sensors (e.g. neighbours') - currently messages are
 
 * somewhat difficult to implement
 * potentially fuzzy code structure
+
+### Update: Solution #3 has been implemented and the code does not look too bad, IMHO!
+
+## Implementing Rain Gauge Statistics
+
+Currently, the rain gauge value is provided as-is, 0...9999 mm for the "5-in-1" protocol, 0...19999 for the "6-in-1" protocol. When an overflow occurred in the former, my main customer (Dad!) thought he had found a bug! (Whaaat?)
+
+To get an idea of which range of values can be expected in specific time, I had a look at [Wikipedia's list of weather records](https://en.wikipedia.org/wiki/List_of_weather_records#Rain).
