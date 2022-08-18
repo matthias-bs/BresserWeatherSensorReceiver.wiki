@@ -74,3 +74,12 @@ The following problems have to be addressed:
 ## Lightning sensor
 
 In need of a lightning sensor? Stay tuned: https://github.com/merbanan/rtl_433/issues/2140
+
+## Resources
+
+Löffler, Hans: Meteorologische Bodenmesstechnik (vormals:
+Instrumentenkunde). Offenbach am Main: Leitfaden für die Ausbildung im
+Deutschen Wetterdienst Nr. 6, Selbstverlag des Deutschen Wetterdienstes,
+2012 ([Link](https://www.dwd.de/DE/leistungen/pbfb_verlag_leitfaeden/pdf_einzelbaende/leitfaden6_pdf.pdf)) 
+
+(Everything you **ever** wanted to know about ground-based weather sensors - and much more! - in German)
