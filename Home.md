@@ -6,7 +6,7 @@ e.g. Weather Sensor and Soil Moisture Sensor
 
 Option for skipping unwanted sensors (e.g. neighbours') - currently messages are received and decoded regardless of type or ID of sensor!
 
-3 Different solutions are considered:
+3 Different solutions have been considered:
 
 ### Solution 1
 * decode radio messages in order as received
@@ -63,12 +63,17 @@ Currently, the rain gauge value is provided as-is, 0...9999 mm for the "5-in-1" 
 The following problems have to be addressed: 
 * Which values are needed?
 
-Rate - Current rainfall rate (base on 10 min rain data)
-Hourly - the total rainfall in the past hour
-Daily - the total rainfall from midnight (default)
-Weekly - the total rainfall of the current week
-Monthly - the total rainfall of the current calendar month
-Total - the total rainfall since the last reset
+   * Rate - Current rainfall rate (base on 10 min rain data)
+
+   * Hourly - the total rainfall in the past hour
+
+   * Daily - the total rainfall from midnight (default)
+
+   * Weekly - the total rainfall of the current week
+
+   * Monthly - the total rainfall of the current calendar month
+
+   * Total - the total rainfall since the last reset
 
 * Which range can be expected from those values?<sup>1</sup>
 * Which data has to be accumulated in nonvolatile memory
