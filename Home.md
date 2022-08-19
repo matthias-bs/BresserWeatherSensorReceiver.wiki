@@ -62,12 +62,22 @@ Currently, the rain gauge value is provided as-is, 0...9999 mm for the "5-in-1" 
 
 The following problems have to be addressed: 
 * Which values are needed?
+
+Rate - Current rainfall rate (base on 10 min rain data)
+Hourly - the total rainfall in the past hour
+Daily - the total rainfall from midnight (default)
+Weekly - the total rainfall of the current week
+Monthly - the total rainfall of the current calendar month
+Total - the total rainfall since the last reset
+
 * Which range can be expected from those values?<sup>1</sup>
 * Which data has to be accumulated in nonvolatile memory
 * How does this data fit into the limited LoRaWAN payload?
 * How to get the date and time of day (from the LoRaWAN network)?
 * Which re-syncing interval of the RTC to the network time is reasonable?
 * Do we have to consider daylight saving time?
+
+Yes, if we want to calculate daily rainfall correctly.
 
 [1]: To get an idea of which range amount of rain can be expected in specific time, I had a look at [Wikipedia's list of weather records](https://en.wikipedia.org/wiki/List_of_weather_records#Rain).
 
