@@ -77,7 +77,7 @@ The following problems have to be addressed:
 
 * Which range can be expected from those values?
 
-  see [Wikipedia's list of weather records](https://en.wikipedia.org/wiki/List_of_weather_records#Rain).
+  see [Wikipedia's list of weather records - Section "Rain"](https://en.wikipedia.org/wiki/List_of_weather_records#Rain)
 
 * Which data has to be accumulated in nonvolatile memory
 * How does this data fit into the limited LoRaWAN payload?
