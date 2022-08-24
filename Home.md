@@ -86,7 +86,7 @@ The following problems have to be addressed:
    This is more https://github.com/matthias-bs/BresserWeatherSensorTTN specific.
 
    * Get date and time from LoRaWAN network :heavy_check_mark:
-   * Set/get RTC time
+   * Set/get RTC time :hourglass_flowing_sand:
    * Adjust time zone and DST
 
 * Which re-syncing interval of the RTC to the network time is reasonable?
