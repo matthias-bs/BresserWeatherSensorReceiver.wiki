@@ -82,6 +82,13 @@ The following problems have to be addressed:
 * Which data has to be accumulated in nonvolatile memory
 * How does this data fit into the limited LoRaWAN payload?
 * How to get the date and time of day (from the LoRaWAN network)?
+
+   This is more https://github.com/matthias-bs/BresserWeatherSensorTTN specific.
+
+   * Get date and time from LoRaWAN network :heavy_check_mark:
+   * Set/get RTC time
+   * Adjust time zone and DST
+
 * Which re-syncing interval of the RTC to the network time is reasonable?
 * Do we have to consider daylight saving time?
 
