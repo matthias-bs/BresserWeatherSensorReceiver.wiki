@@ -91,11 +91,12 @@ The following problems have to be addressed:
      
      (Implemented with https://github.com/fbiego/ESP32Time)
 
-   * Adjust time zone and DST :hourglass_flowing_sand:
+   * Adjust time zone and DST :heavy_check_mark:
 
-     (https://github.com/JChristensen/Timezone seems to be the solution
+     (Implemented with https://github.com/JChristensen/Timezone)
 
-* Which re-syncing interval of the RTC to the network time is reasonable?)
+* Which re-syncing interval of the RTC to the network time is reasonable?) :hourglass_flowing_sand:
+
 * Do we have to consider daylight saving time?
 
    Yes, if we want to calculate daily (and monthly) rainfall correctly.
