@@ -79,7 +79,7 @@ The following problems have to be addressed:
 
   see [Wikipedia's list of weather records - Section "Rain"](https://en.wikipedia.org/wiki/List_of_weather_records#Rain)
 
-* Which data has to be accumulated in nonvolatile memory
+* Which data has to be accumulated in nonvolatile memory :hourglass_flowing_sand:
 * How does this data fit into the limited LoRaWAN payload?
 * How to get the date and time of day (e.g. from the LoRaWAN network)?
 
@@ -95,11 +95,15 @@ The following problems have to be addressed:
 
      (Implemented with https://github.com/JChristensen/Timezone)
 
-* Which re-syncing interval of the RTC to the network time is reasonable?) :hourglass_flowing_sand:
+* Which re-syncing interval of the RTC to the network time is reasonable?)
+     
+     Assuming 24 hours, can be configured with `CLOCK_SYNC_INTERVAL` in `BresserWartherSensorTTN.cfg`.
 
 * Do we have to consider daylight saving time?
 
    Yes, if we want to calculate daily (and monthly) rainfall correctly.
+
+* Implement reset of total rainfall by LoRaWAN dwonlink message?
 
 ## Lightning sensor
 
