@@ -87,9 +87,9 @@ The following problems have to be addressed:
        if (tsPrev.<x> != tsNow.<x>) {
            // day/week/month has changed
            // save timestamp at begin of new interval 
-           tsBegin_<x> = tsPrev;
+           tsBegin_<x> = tsNow;
            // save rain gauge value at begin of new interval
-           rainBegin_<x> = rainPrev;
+           rainBegin_<x> = rainNow;
        }
        rain_<x> = rainNow - rainBegin_<x>;
    }
