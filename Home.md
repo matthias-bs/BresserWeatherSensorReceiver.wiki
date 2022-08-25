@@ -79,7 +79,35 @@ The following problems have to be addressed:
 
   see [Wikipedia's list of weather records - Section "Rain"](https://en.wikipedia.org/wiki/List_of_weather_records#Rain)
 
-* Which data has to be accumulated in nonvolatile memory :hourglass_flowing_sand:
+* Which algorithms are needed? Which data has to be accumulated in nonvolatile memory? :hourglass_flowing_sand:
+
+   Pseudocode:
+   ```
+   foreach x in {day, week, month} {
+       if (tsPrev.<x> != tsNow.<x>) {
+           // day/week/month has changed
+           // save timestamp at begin of new interval 
+           tsBegin_<x> = tsPrev;
+           // save rain gauge value at begin of new interval
+           rainBegin_<x> = rainPrev;
+       }
+       rain_<x> = rainNow - rainBegin_<x>;
+   }
+   ```
+
+   **Note:**
+
+   The begin of an accumulation interval (daily/weekly/monthly) is not detected exactly if the algorithm is executed at an interval (e.g. 10 minutes). In this case, the maximum deviation of the actual (timestamp;value)-pair from the ideal (timestamp;value)-pair is the length of the execution interval and the maximum possible change of value in this interval, respectively. 
+
+   | Value   | NV data   |
+   | ------- | --------- |
+   |         | `ts_prev` |  
+   | Hourly  |  (ToDo) |
+   | Daily   | `tsBegin_day`, `rainBegin_day`     |
+   | Weekly  | `tsBegin_week`, `rainBegin_week`   |
+   | Monthly | `tsBegin_month`, `rainBegin_month` |
+   
+ 
 * How does this data fit into the limited LoRaWAN payload?
 * How to get the date and time of day (e.g. from the LoRaWAN network)?
 
