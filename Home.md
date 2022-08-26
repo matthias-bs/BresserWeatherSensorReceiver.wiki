@@ -95,6 +95,15 @@ The following problems have to be addressed:
    }
    ```
 
+   ```
+           
+          ---------------     -----------
+     .-> |   |   |   |   |...|   |   |   |--. 
+     |    ---------------     -----------   |
+     |     ^                   ^            |
+     |    tail                head          |
+     `--------------------------------------'
+   ```
    **Note:**
 
    The begin of an accumulation interval (daily/weekly/monthly) is not detected exactly if the algorithm is executed at an interval (e.g. 10 minutes). In this case, the maximum deviation of the actual (timestamp;value)-pair from the ideal (timestamp;value)-pair is the length of the execution interval and the maximum possible change of value in this interval, respectively. 
