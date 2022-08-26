@@ -80,7 +80,7 @@ The following problems have to be addressed:
   see [Wikipedia's list of weather records - Section "Rain"](https://en.wikipedia.org/wiki/List_of_weather_records#Rain)
 
 * Which algorithms are needed? Which data has to be accumulated in nonvolatile memory? :hourglass_flowing_sand:
-
+   * Daily/weekly/monthly rainfall
    Pseudocode:
    ```
    foreach x in {day, week, month} {
@@ -95,6 +95,13 @@ The following problems have to be addressed:
    }
    ```
 
+   **Note:**
+
+   The begin of an accumulation interval (daily/weekly/monthly) is not detected exactly if the algorithm is executed at an interval (e.g. 10 minutes). In this case, the maximum deviation of the actual (timestamp;value)-pair from the ideal (timestamp;value)-pair is the length of the execution interval and the maximum possible change of value in this interval, respectively. 
+
+
+    * Total rainfall in the past hour
+
    ```
            
           ---------------     -----------
@@ -104,9 +111,11 @@ The following problems have to be addressed:
      |    tail                head          |
      `--------------------------------------'
    ```
-   **Note:**
+   | t_sleep        | t_rx_sensor ...         | t_LoRaWAN ...                | 
+   | -------------- | ----------------------- | ---------------------------- |
+   | SLEEP_INTERVAL | < WEATHERSENSOR_TIMEOUT | < SLEEP_TIMEOUT_JOINED (min.) <br>or<br> < SLEEP_TIMEOUT_INITIAL + SLEEP_TIMEOUT_JOINED + SLEEP_TIMEOUT_EXTRA (max.) | 
 
-   The begin of an accumulation interval (daily/weekly/monthly) is not detected exactly if the algorithm is executed at an interval (e.g. 10 minutes). In this case, the maximum deviation of the actual (timestamp;value)-pair from the ideal (timestamp;value)-pair is the length of the execution interval and the maximum possible change of value in this interval, respectively. 
+   * Result
 
    | Value   | NV data   |
    | ------- | --------- |
