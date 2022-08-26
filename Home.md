@@ -102,8 +102,8 @@ The following problems have to be addressed:
 
     * Total rainfall in the past hour
 
-   ```
-           
+      To determine the rainfall in the past hour, timestamps and rain gauge values are stored in a circular buffer:
+   ```     
           ---------------     -----------
      .-> |   |   |   |   |...|   |   |   |--. 
      |    ---------------     -----------   |
@@ -111,6 +111,12 @@ The following problems have to be addressed:
      |    tail                head          |
      `--------------------------------------'
    ```
+
+   * new value: `rain[head] = rainNow; increment(head);`
+   * remove stale entries: `if ((tsNow-tsTail) > 1hour) { increment(tail); }`
+   * calculate hourly rate: `rain_hour = rain[head] - rain[tail]`
+
+
    | t_sleep        | t_rx_sensor ...         | t_LoRaWAN ...                | 
    | -------------- | ----------------------- | ---------------------------- |
    | SLEEP_INTERVAL | < WEATHERSENSOR_TIMEOUT | < SLEEP_TIMEOUT_JOINED (min.) <br>or<br> < SLEEP_TIMEOUT_INITIAL + SLEEP_TIMEOUT_JOINED + SLEEP_TIMEOUT_EXTRA (max.) | 
