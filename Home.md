@@ -126,12 +126,11 @@ The following problems have to be addressed:
 
    | Value   | NV data   |
    | ------- | --------- |
-   |         | `ts_prev` |  
-   | Hourly  |  (ToDo) |
+   | Hourly  |  `ts[BUF_SIZE]`, `rain[BUF_SIZE]`, `head`, `tail` |
    | Daily   | `tsBegin_day`, `rainBegin_day`     |
    | Weekly  | `tsBegin_week`, `rainBegin_week`   |
    | Monthly | `tsBegin_month`, `rainBegin_month` |
-   
+   |         | `ts_prev` |  
  
 * How does this data fit into the limited LoRaWAN payload?
 * How to get the date and time of day (e.g. from the LoRaWAN network)?
