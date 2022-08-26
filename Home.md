@@ -112,8 +112,8 @@ The following problems have to be addressed:
      `--------------------------------------'
    ```
 
-   * new value: `rain[head] = rainNow; increment(head);`
-   * remove stale entries: `if ((tsNow-tsTail) > 1hour) { increment(tail); }`
+   * new value: `increment(head); rain[head] = rainNow; ts[head] = tsNow;`
+   * remove stale entries: `if ((ts[head]-ts[tail]) > 1hour) { increment(tail); }`
    * calculate hourly rate: `rain_hour = rain[head] - rain[tail]`
 
   The required size of the circular buffer is determined by dividing one hour by the minimum sensor data reception interval, e.g. for 1 hour at an interval of 6 minutes, 10 entries are needed. For https://github.com/matthias-bs/BresserWeatherSensorTTN, only the sleep interval is fixed, the sensor reception interval and the LoRaWAN transmission interval are variable (but limited):
