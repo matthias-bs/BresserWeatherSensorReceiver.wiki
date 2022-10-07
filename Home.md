@@ -61,9 +61,9 @@ Solution #3 has been implemented and the code does not look too bad, IMHO!
 Currently, the rain gauge value is provided as-is, 0...99.9 mm for the "5-in-1" protocol, 0...19999.9 for the "6-in-1" protocol. When an overflow occurred in the former, my main and only customer (Dad!) thought that he had found a bug in my code! (Whaaat? :open_mouth:) After some explanation, he stated that it would be nice to have the same kind of data on the smartphone's MQTT Panel as on the Bresser weather station display. Here comes the feature request...
 
 The following problems have to be addressed: 
-* Which values are needed?
+* Which values are wanted/needed?
 
-   * Rate - Current rainfall rate (base on 10 min rain data)
+   * Rate - Current rainfall rate (base on 10 min rain data) [not implemented]
 
    * Hourly - the total rainfall in the past hour
 
@@ -73,13 +73,13 @@ The following problems have to be addressed:
 
    * Monthly - the total rainfall of the current calendar month
 
-   * Total - the total rainfall since the last reset
+   * Total - the total rainfall since the last reset [not implemented]
 
 * Which range can be expected from those values?
 
   see [Wikipedia's list of weather records - Section "Rain"](https://en.wikipedia.org/wiki/List_of_weather_records#Rain)
 
-* Which algorithms are needed? Which data has to be accumulated in nonvolatile memory? :hourglass_flowing_sand:
+* Which algorithms are needed? Which data has to be accumulated in nonvolatile memory?
    * Daily/weekly/monthly rainfall
    Pseudocode:
    ```
@@ -134,6 +134,10 @@ The following problems have to be addressed:
    | Monthly | `tsBegin_month`, `rainBegin_month` |
    |         | `ts_prev` |  
  
+  In the actual implementation, the following optimizations have been made to save non-volatile memory:
+  * Hourly: timestamps are stored as seconds since midnight, rain gauge values are stored as 16-bit fixed point data (1 decimal)
+  * Daily/Weekly/Monthly: only the required parts of a timestamp (i.e. day, week or month) are stored
+
 * How does this data fit into the limited LoRaWAN payload?
 * How to get the date and time of day (e.g. from the LoRaWAN network)?
 
