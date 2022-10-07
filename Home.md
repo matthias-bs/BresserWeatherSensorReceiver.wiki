@@ -80,6 +80,8 @@ The following problems have to be addressed:
   see [Wikipedia's list of weather records - Section "Rain"](https://en.wikipedia.org/wiki/List_of_weather_records#Rain)
 
 * Which algorithms are needed? Which data has to be accumulated in nonvolatile memory?
+   In any case, an overflow of the rain gauge value has to be taken into account. The maximum rain gauge value has to be provided and the number of overflows must be stored.
+
    * Daily/weekly/monthly rainfall
    Pseudocode:
    ```
@@ -164,7 +166,24 @@ The following problems have to be addressed:
 
    Yes, if we want to calculate daily (and monthly) rainfall correctly.
 
-* Implement reset of total rainfall by LoRaWAN dwonlink message?
+* Implement reset of total rainfall by LoRaWAN downlink message?
+  
+  currently not implemented
+
+## Testing Rain Gauge Statistics
+
+Due to the relative complexity and the time-scale of real input data, unit tests have been implemented with [CppUTest](http://cpputest.github.io/) in https://github.com/matthias-bs/BresserWeatherSensorReceiver/tree/main/test.
+
+There are two sets of tests:
+1. [TestRainGauge.cpp](https://github.com/matthias-bs/BresserWeatherSensorReceiver/blob/main/test/src/TestRainGauge.cpp) - artificial test data; separate tests for each function, considering corner cases
+2. [TestRainGaugeReal.cpp](https://github.com/matthias-bs/BresserWeatherSensorReceiver/blob/main/test/src/TestRainGaugeReal.cpp) - generated from real-world data ([Pottery Fields rain gauge rainfall data - 12/06/2013 - 21/02/2016](https://ckan.publishing.service.gov.uk/dataset/pottery-fields-rain-gauge-rainfall-data/resource/ce3959c6-af35-429e-b13c-f3d8a3ec9f38)); all functions combined
+
+In addition to the test results, the test coverage (line coverage) is provided.
+
+While the actual implementation- and testing-cycle has been done locally, the unit tests are now also implemented as [CppUTest.yml](https://github.com/matthias-bs/BresserWeatherSensorReceiver/blob/main/.github/workflows/CppUTest.yml) GitHub workflow with GitHub Actions.
+
+The coverage report is exported to https://coveralls.io/github/matthias-bs/BresserWeatherSensorReceiver using the [Coveralls GitHub Action](
+https://github.com/marketplace/actions/coveralls-github-action).
 
 ## Lightning sensor
 
