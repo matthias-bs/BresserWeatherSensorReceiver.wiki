@@ -139,6 +139,9 @@ The following problems have to be addressed:
   * Daily/Weekly/Monthly: only the required parts of a timestamp (i.e. day, week or month) are stored
 
 * How does this data fit into the limited LoRaWAN payload?
+
+  Currently all four values are transmitted as float (i.e. 4 bytes each). If required, 16-bit fixed point values could be used, but care has to be taken that no overflow occurs (considering global extremes). 
+
 * How to get the date and time of day (e.g. from the LoRaWAN network)?
 
    * Get date and time from LoRaWAN network :heavy_check_mark:
