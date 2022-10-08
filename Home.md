@@ -176,7 +176,7 @@ Due to the relative complexity and the time-scale of real input data, unit tests
 
 There are two sets of tests:
 1. [TestRainGauge.cpp](https://github.com/matthias-bs/BresserWeatherSensorReceiver/blob/main/test/src/TestRainGauge.cpp) - artificial test data; separate tests for each function, considering corner cases
-2. [TestRainGaugeReal.cpp](https://github.com/matthias-bs/BresserWeatherSensorReceiver/blob/main/test/src/TestRainGaugeReal.cpp) - generated from real-world data ([Pottery Fields rain gauge rainfall data - 12/06/2013 - 21/02/2016](https://ckan.publishing.service.gov.uk/dataset/pottery-fields-rain-gauge-rainfall-data/resource/ce3959c6-af35-429e-b13c-f3d8a3ec9f38)); all functions combined
+2. [TestRainGaugeReal.cpp](https://github.com/matthias-bs/BresserWeatherSensorReceiver/blob/main/test/src/TestRainGaugeReal.cpp) - generated from real-world data ([Pottery Fields rain gauge rainfall data - 12/06/2013 - 21/02/2016](https://ckan.publishing.service.gov.uk/dataset/pottery-fields-rain-gauge-rainfall-data/resource/ce3959c6-af35-429e-b13c-f3d8a3ec9f38)) with [raindata2test.pl](https://github.com/matthias-bs/BresserWeatherSensorReceiver/blob/main/test/raindata2test.pl); all functions combined
 
 In addition to the test results, the test coverage (line coverage) is provided.
 
