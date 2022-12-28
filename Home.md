@@ -203,6 +203,14 @@ I also noticed that radiated emissions from other electronic devices (PC, other 
 
 BUT - I got almost rock solid reception when I changed to the [Adafruit RFM95W LoRa Radio Transceiver Breakout](https://www.adafruit.com/product/3072) with a proper antenna ([Delock LoRa 868 MHz Antenna SMA plug 3 dBi omnidirectional with tilt joint black](https://www.delock.de/produkt/89769/merkmale.html?setLanguage=en) in my case). I don't know if this is due to better chip design, better PCB design or just the antenna.
 
+## ESP32 Logging
+
+See
+* https://thingpulse.com/esp32-logging/
+* https://www.mischianti.org/2020/09/20/esp32-manage-multiple-serial-and-logging-for-debugging-3/
+
+(With workaround for ESP8266; see https://github.com/matthias-bs/BresserWeatherSensorReceiver/blob/development/src/WeatherSensorCfg.h)
+
 ## Resources
 
 Löffler, Hans: Meteorologische Bodenmesstechnik (vormals:
