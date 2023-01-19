@@ -150,6 +150,8 @@ The following problems have to be addressed:
  
        This is implemented in https://github.com/matthias-bs/BresserWeatherSensorTTN
 
+   * Set date and time by LoRaWAN downlink message :heavy_check_mark:
+
    * Set/get RTC time :heavy_check_mark:
      
      (Implemented with https://github.com/fbiego/ESP32Time)
