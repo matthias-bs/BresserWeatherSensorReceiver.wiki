@@ -156,19 +156,17 @@ The following problems have to be addressed:
 
    * Adjust time zone and DST :heavy_check_mark:
 
-     (Implemented with https://github.com/JChristensen/Timezone)
 
 * Which re-syncing interval of the RTC to the network time is reasonable?)
      
-     Assuming 24 hours, can be configured with `CLOCK_SYNC_INTERVAL` in `BresserWartherSensorTTN.cfg`.
+     Assuming 24 hours, can be configured with `CLOCK_SYNC_INTERVAL` in `BresserWeatherSensorTTN.cfg`.
 
 * Do we have to consider daylight saving time?
 
    Yes, if we want to calculate daily (and monthly) rainfall correctly.
 
-* Implement reset of total rainfall by LoRaWAN downlink message?
+* Implement reset of rain gauge statistics by LoRaWAN downlink message :heavy_check_mark:
   
-  currently not implemented
 
 ## Testing Rain Gauge Statistics
 
