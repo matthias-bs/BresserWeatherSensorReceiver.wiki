@@ -189,6 +189,10 @@ https://github.com/marketplace/actions/coveralls-github-action).
 
 In need of a lightning sensor? Stay tuned: https://github.com/merbanan/rtl_433/issues/2140
 
+Another solution (connected via I²C and IRQ):
+https://www.dfrobot.com/product-1828.html
+
+
 ## Radio Transceiver Range
 
 Transmission range depends on many factors. In some cases the range on the original equipment (outdoor sensor and weather station/display) cannot be achieved with a home-made receiver.
