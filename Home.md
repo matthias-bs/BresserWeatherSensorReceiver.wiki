@@ -189,13 +189,13 @@ https://github.com/marketplace/actions/coveralls-github-action).
 
 In need of a lightning sensor? Stay tuned: https://github.com/merbanan/rtl_433/issues/2140
 
-Another solution (connected via I²C and IRQ):
+Another solution (wired connection to the base station):
 
-* https://www.dfrobot.com/product-1828.html
+* I²C: https://www.dfrobot.com/product-1828.html
 
 or
 
-* https://github.com/sparkfun/SparkFun_AS3935_Lightning_Detector
+* I²C/SPI: https://github.com/sparkfun/SparkFun_AS3935_Lightning_Detector / https://github.com/sparkfun/SparkFun_AS3935_Lightning_Detector_Arduino_Library
 
 
 ## Radio Transceiver Range
