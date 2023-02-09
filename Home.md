@@ -191,6 +191,8 @@ In need of a lightning sensor? Stay tuned: https://github.com/merbanan/rtl_433/i
 
 Another solution (connected via I²C and IRQ):
 https://www.dfrobot.com/product-1828.html
+or
+https://github.com/sparkfun/SparkFun_AS3935_Lightning_Detector
 
 
 ## Radio Transceiver Range
