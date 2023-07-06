@@ -187,7 +187,7 @@ https://github.com/marketplace/actions/coveralls-github-action).
 
 ## Lightning sensor
 
-In need of a lightning sensor? Stay tuned: https://github.com/merbanan/rtl_433/issues/2140
+In need of a lightning sensor? Stay tuned: https://github.com/merbanan/rtl_433/issues/2140 and [#10 Bresser Lightning Sensor](https://github.com/matthias-bs/BresserWeatherSensorReceiver/issues/10)
 
 Another solution (wired connection to the base station):
 
@@ -197,6 +197,9 @@ or
 
 * I²C/SPI: https://github.com/sparkfun/SparkFun_AS3935_Lightning_Detector / https://github.com/sparkfun/SparkFun_AS3935_Lightning_Detector_Arduino_Library
 
+No lightning when you need it? Check the [Playing With Fusion Digital Lightning Sensor Tester Arduino Shield for AS3935](https://www.playingwithfusion.com/productview.php?pdid=55) and the [Demo Kit for AS3935](https://www.sciosense.com/products/wireless-sensor-nodes/demo-kit-for-as3935/).
+
+Some awesome lightning detectors: http://techlib.com/electronics/lightning.html
 
 ## Radio Transceiver Range
 
