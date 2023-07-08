@@ -209,7 +209,25 @@ Some awesome lightning detectors: http://techlib.com/electronics/lightning.html
 
 ### Sensor Testbench / Lightning Emulation
 
-No lightning when you need it? Check the [Playing With Fusion Digital Lightning Sensor Tester Arduino Shield for AS3935](https://www.playingwithfusion.com/productview.php?pdid=55) and the [Demo Kit for AS3935](https://www.sciosense.com/products/wireless-sensor-nodes/demo-kit-for-as3935/).
+No lightning when you need it? Then a lightning tester comes into play.
+
+1. [Demo Kit for AS3935](https://www.sciosense.com/products/wireless-sensor-nodes/demo-kit-for-as3935/)
+
+   The documentation is really good, but many discontinued components are used and the price (for a hobbyist) is a little too much. Most of the components can easily be substituted, but I could not find a matching replacement for the [AMS AS1101](https://ams-osram.com/products/interfaces/led-drivers/ams-as1104-led-driver-ic) LED driver.
+
+2. [Playing With Fusion Digital Lightning Sensor Tester Arduino Shield for AS3935](https://www.playingwithfusion.com/productview.php?pdid=55)
+
+   The hardware is affordable, but shipping from the US to Europe costs a small fortune. No schematic is provided, so there is no chance for DIY. There seem to be many similarities to the AMS Demo Kit, but I could not find a matching IC for the LED driver. 
+
+3. Finally see section [AS3935 Lightning Generator](https://sites.google.com/view/as3935workbook/#h.5x43kh1ifn4o) in Michael Gasperi's [AS3935 Workbook](https://sites.google.com/view/as3935workbook/)
+
+   This circuit uses standard components and is simple enough for DIY. The downside is that it is not exactly calibrated to trigger the sensor's lightning distance detection levels.
+
+1\) and 2) use a LED driver for the oscillator circuit. The rough requirements for a substitute are:
+* Supply voltage: 5 V (or better 3.3 V)
+* Current control via control voltage or via PWM with a frequency significantly higher than the oscillator frequency (500 kHz)
+* LED current >= 35  mA
+* Linear current source preferred (no switching voltage converter)
 
 ## Radio Transceiver Range
 
