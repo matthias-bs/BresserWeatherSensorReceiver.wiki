@@ -203,6 +203,11 @@ Check out the [AS3935 Workbook](https://sites.google.com/view/as3935workbook/) b
 
 Some awesome lightning detectors: http://techlib.com/electronics/lightning.html
 
+Magazine articles regarding the AS3935
+
+* Heise online: [Bauprojekt: Blitzsensor mit Raspberry Pi basteln](https://www.heise.de/ratgeber/Bauprojekt-Blitzsensor-mit-Raspberry-Pi-basteln-9199161.html) (in German, subsription required)
+* Heise online: [Donnerwetter 2.0 – Gewitterwarnungen mit MQTT und Twitter](https://www.heise.de/blog/Wetter-2-0-3312871.html) (in German)
+
 ### Lightning Map
 
 [WeatherBug Lightning Strike Map](https://www.weatherbug.com/alerts/spark/)
