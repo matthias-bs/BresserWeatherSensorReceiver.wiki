@@ -208,10 +208,6 @@ Magazine articles regarding the AS3935
 * Heise online: [Bauprojekt: Blitzsensor mit Raspberry Pi basteln](https://www.heise.de/ratgeber/Bauprojekt-Blitzsensor-mit-Raspberry-Pi-basteln-9199161.html) (in German, subsription required)
 * Heise online: [Donnerwetter 2.0 – Gewitterwarnungen mit MQTT und Twitter](https://www.heise.de/blog/Wetter-2-0-3312871.html) (in German)
 
-### Lightning Map
-
-[WeatherBug Lightning Strike Map](https://www.weatherbug.com/alerts/spark/)
-
 ### Sensor Testbench / Lightning Emulation
 
 No lightning when you need it? Then a lightning tester comes into play.
@@ -247,6 +243,11 @@ The YouTube video [#182 ESP32 Lora Boards: What you need to know before you buy 
 I also noticed that radiated emissions from other electronic devices (PC, other microcontroller boards, ...) near the receiver had significant influence on signal quality. I even noticed that the power supply had some influence (USB power from my notebook was bad, USB power from my desktop PC or wall adapter was fine).
 
 BUT - I got almost rock solid reception when I changed to the [Adafruit RFM95W LoRa Radio Transceiver Breakout](https://www.adafruit.com/product/3072) with a proper antenna ([Delock LoRa 868 MHz Antenna SMA plug 3 dBi omnidirectional with tilt joint black](https://www.delock.de/produkt/89769/merkmale.html?setLanguage=en) in my case). I don't know if this is due to better chip design, better PCB design or just the antenna.
+
+### More about Lightning
+
+[WeatherBug Lightning Strike Map](https://www.weatherbug.com/alerts/spark/)
+[ESA: First data from Europe’s Lightning Imager](https://www.esa.int/ESA_Multimedia/Videos/2023/07/First_data_from_Europe_s_Lightning_Imager)
 
 ## ESP32 Logging
 
