@@ -230,6 +230,25 @@ No lightning when you need it? Then a lightning tester comes into play.
 * LED current >= 35  mA
 * Linear current source preferred (no switching voltage converter)
 
+### Bresser Lightning Sensor
+
+From [merbanan/rtl_433/issues/2140#issuecomment-1238470766](https://github.com/merbanan/rtl_433/issues/2140#issuecomment-1238470766):
+
+Some information on the [FCC website](https://www.fcc.gov/oet/ea/fccid)
+
+* Enter>> Grantee code 2ALZ7 .. press Search
+* Should present CCL Electronics Ltd - Products
+* Lightning Detector is under 2ALZ7-3129A2103
+* Under column named Display Exhibits click on Detail ... select ok
+* View Attachment of your choice
+
+
+### More about Lightning
+
+[WeatherBug Lightning Strike Map](https://www.weatherbug.com/alerts/spark/)
+
+[ESA: First data from Europe’s Lightning Imager](https://www.esa.int/ESA_Multimedia/Videos/2023/07/First_data_from_Europe_s_Lightning_Imager)
+
 ## Radio Transceiver Range
 
 Transmission range depends on many factors. In some cases the range on the original equipment (outdoor sensor and weather station/display) cannot be achieved with a home-made receiver.
@@ -243,11 +262,6 @@ The YouTube video [#182 ESP32 Lora Boards: What you need to know before you buy 
 I also noticed that radiated emissions from other electronic devices (PC, other microcontroller boards, ...) near the receiver had significant influence on signal quality. I even noticed that the power supply had some influence (USB power from my notebook was bad, USB power from my desktop PC or wall adapter was fine).
 
 BUT - I got almost rock solid reception when I changed to the [Adafruit RFM95W LoRa Radio Transceiver Breakout](https://www.adafruit.com/product/3072) with a proper antenna ([Delock LoRa 868 MHz Antenna SMA plug 3 dBi omnidirectional with tilt joint black](https://www.delock.de/produkt/89769/merkmale.html?setLanguage=en) in my case). I don't know if this is due to better chip design, better PCB design or just the antenna.
-
-### More about Lightning
-
-[WeatherBug Lightning Strike Map](https://www.weatherbug.com/alerts/spark/)
-[ESA: First data from Europe’s Lightning Imager](https://www.esa.int/ESA_Multimedia/Videos/2023/07/First_data_from_Europe_s_Lightning_Imager)
 
 ## ESP32 Logging
 
