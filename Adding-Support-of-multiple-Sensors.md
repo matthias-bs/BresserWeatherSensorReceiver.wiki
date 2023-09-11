@@ -1,4 +1,4 @@
-e.g. Weather Sensor and Soil Moisture Sensor
+The SW should be able to receive data from multiple sensors, e.g. a Weather Sensor and a Soil Moisture Sensor.
 
 Option for skipping unwanted sensors (e.g. neighbours') - currently messages are received and decoded regardless of type or ID of sensor!
 
