@@ -1,5 +1,3 @@
-## Adding Support of multiple Sensors
-
 e.g. Weather Sensor and Soil Moisture Sensor
 
 Option for skipping unwanted sensors (e.g. neighbours') - currently messages are received and decoded regardless of type or ID of sensor!
